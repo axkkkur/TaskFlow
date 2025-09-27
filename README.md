@@ -30,7 +30,7 @@ A modern task management application built with Next.js for efficient project tr
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/axkkkur/TaskFlow
    cd taskflow-nextjs
    ```
 
